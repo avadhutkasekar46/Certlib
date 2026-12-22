@@ -16,13 +16,13 @@
       "id": "1",
       "category": "Textile Certification",
       "standard": "GOTS",
-      "title": "GOTS — official resource",
-      "url": "https://global-standard.org/",
+      "title": "GOTS_v8.0_signed",
+      "url": "https://global-standard.org/images/resource-library/documents/standard-and-manual/GOTS_v8.0_signed.pdf/",
       "source": "Official",
       "access": "Unknown",
       "type": "Official Resources",
       "status": "Unverified",
-      "version": "",
+      "version": "8.0",
       "effective": "",
       "deadline": "",
       "verified": "",
@@ -771,6 +771,25 @@
       "keywords": "",
       "history": "",
       "added": "2026-12-15"
-    }
+    },
+    {
+      "id": "41",
+      "category": "Textile Certification",
+      "standard": "GOTS",
+      "title": "MANUAL FOR THE IMPLEMENTATION OF GOTS",
+      "url": "https://global-standard.org/images/IM__Manual_for_the_Implementation_of_GOTS__v7.2__Final__2024-09-20_signed.pdf",
+      "source": "Official",
+      "access": "Unknown",
+      "type": "Official Resources",
+      "status": "Unverified",
+      "version": "7.2",
+      "effective": "",
+      "deadline": "",
+      "verified": "",
+      "next": "",
+      "keywords": "",
+      "history": "",
+      "added": "2026-12-15"
+    },
   ]
 }
