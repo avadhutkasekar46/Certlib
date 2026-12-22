@@ -1,0 +1,3 @@
+CertLibrary v1.0 — initial working build
+Open CertLibrary.html in Chrome or Edge. No installation required.
+The initial catalogue contains 40 official-source pointers, not verified direct manuals. Check each source and edit the entry with the actual document URL, version and dates. Use Add document for additional manuals. Local PDFs can be placed under Documents and linked using relative paths. Browser file access varies. Export backups regularly in Settings; backups contain metadata, not PDF files. Verification reminders are shown in Update Centre, not in the background. The default interval is 30 days, editable in Settings.
