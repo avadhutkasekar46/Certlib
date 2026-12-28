@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "categories": [
     "Textile Certification",
     "ISO Standards",
@@ -821,6 +821,52 @@
       "id": "1798013137461",
       "added": "2026-12-23",
       "updated": "2026-12-23"
+    },
+    {
+      "title": "ASR-213-V1.3-Materials-Processes-and-Products-Classification",
+      "category": "Textile Certification",
+      "standard": "GRS",
+      "type": "Standards & Manuals",
+      "url": "https://textileexchange.org/app/uploads/2023/10/ASR-213-V1.3-Materials-Processes-and-Products-Classification.pdf",
+      "official": "https://textileexchange.org/app/uploads/2023/10/ASR-213-V1.3-Materials-Processes-and-Products-Classification.pdf",
+      "issuer": "Textile Exchange",
+      "version": "1.3",
+      "status": "Current",
+      "source": "Supporting",
+      "access": "Free",
+      "publication": "",
+      "effective": "",
+      "deadline": "",
+      "verified": "",
+      "next": "",
+      "keywords": "",
+      "history": "",
+      "id": "1798437879657",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "title": "ASR-214-V1.3 Geographic Classification",
+      "category": "Textile Certification",
+      "standard": "GRS",
+      "type": "Other",
+      "url": "https://docs.google.com/spreadsheets/d/1XrJiOk_3C1deCgFLtuzTNn_xjb_MYX8n/edit?usp=sharing&ouid=116525187505305316780&rtpof=true&sd=true",
+      "official": "https://docs.google.com/spreadsheets/d/1XrJiOk_3C1deCgFLtuzTNn_xjb_MYX8n/edit?usp=sharing&ouid=116525187505305316780&rtpof=true&sd=true",
+      "issuer": "Textile Exchange",
+      "version": "1.3",
+      "status": "Current",
+      "source": "Supporting",
+      "access": "Free",
+      "publication": "",
+      "effective": "",
+      "deadline": "",
+      "verified": "",
+      "next": "",
+      "keywords": "",
+      "history": "",
+      "id": "1798439276304",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     }
   ]
 }
